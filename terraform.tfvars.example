@@ -1,0 +1,13 @@
+aws_region                = "ap-south-1"
+project_name              = "CloudNova"
+instance_type             = "t3.micro"
+ec2_instance_connect_cidr = "13.233.177.0/29"
+ssh_allowed_ip            = ""
+ssh_public_key            = ""
+notification_email        = "ops-team@example.com"
+log_retention_days        = 7
+
+cpu_alarm_threshold        = 70
+memory_alarm_threshold     = 75
+http_5xx_alarm_threshold   = 3
+latency_alarm_threshold_ms = 500

@@ -1,0 +1,33 @@
+# Terraform local state and cache
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Sensitive local variable definitions
+terraform.tfvars
+*.auto.tfvars
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.log
+
+# SSH keys and IDE files
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
